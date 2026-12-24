@@ -4,4 +4,8 @@ Download [BS-setup.exe](https://github.com/Balaji-bi/bs-software-/releases/lates
 
 Windows can show a blue "Windows protected your PC" message, because the file is not signed. Choose **More info**, then **Run anyway**.
 
-On a phone, open [bs-soft.vercel.app](https://bs-soft.vercel.app) and add it to the home screen.
+# BS for Android
+
+Download [BS.apk](https://bs-soft.vercel.app/BS.apk) on the phone and open it. Android asks once to allow installing apps from the browser.
+
+On an iPhone, open [bs-soft.vercel.app](https://bs-soft.vercel.app) and add it to the home screen.
